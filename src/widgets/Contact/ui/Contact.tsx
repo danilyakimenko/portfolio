@@ -1,38 +1,6 @@
-import { Button, Input, Section } from '@/shared'
+import { Button, contactItems, Input, Section } from '@/shared'
 
-interface Props {
-  className?: string,
-}
-
-const contactItems = [
-  {
-    label: 'Location',
-    value: 'Tokyo, Japan',
-  },
-  {
-    label: 'Email',
-    value: 'taroyamada5880@gmail.com',
-    href: 'mailto:taroyamada5880@gmail.com'
-  },
-  {
-    label: 'Phone',
-    value: '+810375701108',
-    href: 'tel:+810375701108'
-  },
-  {
-    label: 'Telegram',
-    value: '@TaroYamada08',
-    href: 'https://t.me/TaroYamada08'
-  },
-  {
-    label: 'Discord',
-    value: '@TaroYamada80',
-    href: 'https://t.me/TaroYamada08'
-  },
-
-]
-
-export const Contact = ({ className }: Props) => {
+export const Contact = () => {
   return (
     <Section
       eyebrow="Contact"

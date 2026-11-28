@@ -1,5 +1,4 @@
-import { Section, Tile } from '@/shared'
-import { aboutItems } from '@/widgets/About'
+import { contactItems, Section, Tile } from '@/shared'
 
 export const About = () => {
   return (
@@ -18,7 +17,7 @@ export const About = () => {
         </div>
         <Tile>
           <dl className="grid grid-cols-1 gap-5 sm:grid-cols-2 items-start">
-            {aboutItems.map(({ label, value, href }, index) => {
+            {contactItems.map(({ label, value, href }, index) => {
               return (
                 <div className="grid gap-1" key={index}>
                   <dt className="font-jetbrains text-xs uppercase tracking-wide">

@@ -1,4 +1,4 @@
-export const aboutItems = [
+export const contactItems = [
   {
     label: 'Email',
     value: 'danilyakimenko11@gmail.com',
