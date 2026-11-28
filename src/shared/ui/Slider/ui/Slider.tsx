@@ -66,15 +66,15 @@ export const Slider = ({ projects }: Props) => {
               >
                 {/* Project information */}
                 <div className="flex flex-col items-start p-6 md:p-8">
-                  <h3 className="mb-4 text-2xl font-bold text-zinc-100">
+                  <h3 className="mb-4 text-2xl font-bold text-light">
                     {project.title}
                   </h3>
 
-                  <p className="mb-6 text-sm leading-relaxed text-zinc-400">
+                  <p className="mb-6 text-sm leading-relaxed text-light">
                     {project.description}
                   </p>
 
-                  <h4 className="mb-3 text-sm font-semibold text-zinc-100">
+                  <h4 className="mb-3 text-sm font-semibold text-light">
                     Technologies
                   </h4>
 
@@ -84,7 +84,7 @@ export const Slider = ({ projects }: Props) => {
                         key={technology}
                         className="
                           rounded-full border border-[#30313a]
-                          px-3 py-1.5 text-xs text-zinc-400
+                          px-3 py-1.5 text-xs text-light
                         "
                       >
                         {technology}
@@ -98,7 +98,7 @@ export const Slider = ({ projects }: Props) => {
                     rel="noopener noreferrer"
                     className="
                       mt-auto rounded-lg bg-indigo-400
-                      px-4 py-2.5 text-sm font-semibold text-white
+                      px-4 py-2.5 text-sm font-semibold text-light
                       transition-colors hover:bg-indigo-500
                     "
                   >
