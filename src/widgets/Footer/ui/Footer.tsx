@@ -6,12 +6,13 @@ export const Footer = () => {
   return (
     <footer className="py-6">
       <div className="wrapper flex items-center justify-between">
-        <p className="text-sm">© 2026 Taro Yamada. All rights reserved.</p>
+        <p className="text-sm">© 2026 Danil Yakimenko. All rights reserved.</p>
         <ul className="flex justify-center gap-4 md:justify-start">
           {socialItems.map(({ title, href, icon }, index) => (
             <li key={index}>
               <Link
-                className="inline-flex h-10 w-10 items-center justify-center rounded-md border  text-[var(--color-text-muted)] transition-colors hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-md border  text-muted
+                 transition-colors hover:border-accent"
                 href={href}
                 title={title}
               >

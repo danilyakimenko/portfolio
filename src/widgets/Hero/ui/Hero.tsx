@@ -23,18 +23,18 @@ export const Hero = () => {
             I&#39;m passionate about creating engaging digital experiences with modern technologies and attention to detail.
           </p>
           <div className="mt-8 flex items-center gap-4">
-            <Link
+            <a
               className="button bg-accent hover:text-light hover:bg-accent/80"
-              href="/"
+              href="#contact"
             >
               Get in touch
-            </Link>
-            <Link
+            </a>
+            <a
               className="button"
-              href="/"
+              href="#portfolio"
             >
               View projects
-            </Link>
+            </a>
           </div>
           <ul className="mt-8 flex justify-center gap-4 md:justify-start">
             {socialItems.map(({ title, href, icon }, index) => (

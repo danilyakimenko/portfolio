@@ -15,7 +15,7 @@ export const Section = ({ eyebrow, title, description, id, isLightBackground, cl
   const titleId = `${eyebrow.toLowerCase()}-title`
 
   return (
-    <section className={cn("py-20 border-b border-b-grid-line", {
+    <section className={cn("py-20 border-b border-b-grid-line scroll-mt-15", {
       'bg-elevated': isLightBackground
     })} aria-labelledby={titleId} id={id}>
      <div className="wrapper grid gap-12">
